@@ -1,17 +1,17 @@
 {
   "files": {
-    "main.css": "/cad-library/static/css/main.a7376501.css",
-    "main.js": "/cad-library/static/js/main.e44f4634.js",
+    "main.css": "/cad-library/static/css/main.1d0c9cd9.css",
+    "main.js": "/cad-library/static/js/main.895e8ec1.js",
     "static/media/DBS.png": "/cad-library/static/media/DBS.e0c3f5826d83f5f551bf.png",
     "static/media/Benz.png": "/cad-library/static/media/Benz.2e937b39f5858fd2d53f.png",
     "static/media/gt3rsL.png": "/cad-library/static/media/gt3rsL.d4a30b8afae39f0ecd95.png",
     "static/media/logo192.png": "/cad-library/static/media/logo192.d2307bc4361216c3ad14.png",
     "index.html": "/cad-library/index.html",
-    "main.a7376501.css.map": "/cad-library/static/css/main.a7376501.css.map",
-    "main.e44f4634.js.map": "/cad-library/static/js/main.e44f4634.js.map"
+    "main.1d0c9cd9.css.map": "/cad-library/static/css/main.1d0c9cd9.css.map",
+    "main.895e8ec1.js.map": "/cad-library/static/js/main.895e8ec1.js.map"
   },
   "entrypoints": [
-    "static/css/main.a7376501.css",
-    "static/js/main.e44f4634.js"
+    "static/css/main.1d0c9cd9.css",
+    "static/js/main.895e8ec1.js"
   ]
 }
