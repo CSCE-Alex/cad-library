@@ -1,7 +1,7 @@
 import "./Listings.css";
 import { useState, useEffect } from "react";
 import AddServices from "../../components/add_services/AddServices";
-import ServicesDialog from "../../components/services_dialog/ServicesDialog";
+import ServicesDialog from "../dialog/services_dialog/ServicesDialog";
 
 const API_URL = "https://cadproject-backend-1.onrender.com";
 
